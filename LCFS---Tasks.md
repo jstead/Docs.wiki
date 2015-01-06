@@ -21,6 +21,6 @@ _:_ = EX mode, used to manipulate files e.g : then s/^/# / = at the start of the
 
 **Searching**
 
-**f** = searches the line for characters .e.g fh changes the curser to the next h character 
+**f** = searches the line for characters .e.g fh changes the curser to the next h character  
 **/** = searches the file .e.g /error searches the file for the word/phrase error
 
