@@ -1,6 +1,6 @@
-VI - editing and manipulating Files
+editing and manipulating Files
 
-**Modes**
+**Vi Modes**
 
 _I_ = insert mode
 
@@ -23,6 +23,7 @@ _:_ = EX mode, used to manipulate files e.g : then s/^/# / = at the start of the
 
 **f** = searches the line for characters .e.g fh changes the curser to the next h character  
 **/** = searches the file .e.g /error searches the file for the word/phrase error
+
 
 
 **Archiving and compressing**
