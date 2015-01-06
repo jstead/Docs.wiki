@@ -14,12 +14,13 @@ _:_ = EX mode, used to manipulate files e.g : then s/^/# / = at the start of the
 **dd** = Cut the current line  
 **u** = undo the last command  
 **n** = next match in a search  
-**:%s/*original*/*new*/gc** = :%s = substitute everything from first to last line, GC = (G) substitute on each line, C = Confirm. y=change,a=do all,n=skip this substitute  
+**:%s/orig/new/gc** = :%s = substitute everything from first to last line, GC = (G) substitute on each line, C = Confirm. y=change,a=do all,n=skip this substitute  
 **Vi File1.log File2.log** = this opens File1.log initially to move to File2.log use :n in command mode, to move back to File1.log use :N. :buffers shows file being edited, :buffer 1/2 will move to the relevant File.log
 
 
 
 **Searching**
-_f_ = searches the line for characters .e.g fh changes the curser to the next h character 
-_/_ = searches the file .e.g /error searches the file for the word/phrase error
+
+**f** = searches the line for characters .e.g fh changes the curser to the next h character 
+**/** = searches the file .e.g /error searches the file for the word/phrase error
 
