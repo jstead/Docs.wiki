@@ -31,6 +31,6 @@ tar - bundles a group of files togeather into a single archieve (like .zip but .
 
 **tar czf files.tar.gz file[0-9]** =  tar file compressed with gzip  
 **tar tvf files.tar.gz** = shows files in tar file  
-**gzip files.tar.gz** then **tar --delete --file files.tar** file1 then **tar --update --file files.tar file1**, this ungzips the file removes the file called file1 then uploads the new file file1 then **gzip files.tar**
+**gzip files.tar.gz** then **tar --delete --file files.tar file1** then **tar --update --file files.tar file1**, this ungzips the file removes the file called file1 then uploads the new file file1 then **gzip files.tar**
 
 
