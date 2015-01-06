@@ -1,4 +1,4 @@
-VI
+VI - editing and manipulating Files
 
 **Modes**
 
@@ -23,4 +23,12 @@ _:_ = EX mode, used to manipulate files e.g : then s/^/# / = at the start of the
 
 **f** = searches the line for characters .e.g fh changes the curser to the next h character  
 **/** = searches the file .e.g /error searches the file for the word/phrase error
+
+
+**Archiving and compressing**
+
+tar - bundles a group of files togeather into a single archieve (like .zip but .tar), tar can be used with gzip to create a comparessed tarball/tar file
+
+**tar czf myfiles.tar.gz file[0-9]** =  tar file compressed with gzip  
+**tar tvf filename.tar.gz ** = shows files in tar file
 
