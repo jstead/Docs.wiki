@@ -26,7 +26,7 @@ _:_ = EX mode, used to manipulate files e.g : then s/^/# / = at the start of the
 
 
 
-**Archiving and compressing**
+**Archiving and compressing** - NEED TO ADD BACKUP BITS WITH TAR
 
 tar - bundles a group of files togeather into a single archieve (like .zip but .tar), tar can be used with gzip to create a comparessed tarball/tar file
 
@@ -34,4 +34,16 @@ tar - bundles a group of files togeather into a single archieve (like .zip but .
 **tar tvf files.tar.gz** = shows files in tar file  
 **gzip files.tar.gz** then **tar --delete --file files.tar file1** then **tar --update --file files.tar file1**, this ungzips the file removes the file called file1 then uploads the new file file1 then **gzip files.tar**
 
+**Searching for files using find command**
+
+**find .** = search in current dir  
+*find /** = search everywhere  
+
+options
+**-maxdepth x** - is used for how many folder levels down  
+**-size +2M** - can be used for files bigger than 2MB  
+**-type x** - f=file,d=dir  
+**-name '*file1*'** = search for the file called file1
+**-mtime -180** = last modified time, 
+**-atime -180** = 
 
