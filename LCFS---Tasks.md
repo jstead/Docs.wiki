@@ -67,12 +67,17 @@ R=4
 W=2
 X=1
 
-For example if we want to Grant read, write, and execute permissions for a file to the owner and group owner, and read permissions for the world then we would calculate it by the following
+For example if we want to Grant read, write, and execute permissions for a file (/tmp/file1) to the owner and group owner, and read and execute permissions for the world then we would calculate it by the following
 
 Owner = 4+2+1 = 7
 Group Owner = 4+2+1 = 7
-World = 4
+World = 4 + 1 = 5
 
+sudo chmod 775 /tmp/file1
+
+To revoke permissions e.g Grant read, write, and execute permissions for a file (/tmp/file1) to the owner and group owner, and no permissions for the world then we would calculate it by the following
+
+sudo chmod 750 /tmp/file1
 
 
 
