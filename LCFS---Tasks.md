@@ -44,6 +44,40 @@ options
 **-size +2M** - can be used for files bigger than 2MB  
 **-type x** - f=file,d=dir  
 **-name '*file1*'** = search for the file called file1
-**-mtime -180** = last modified time, 
-**-atime -180** = 
+**-mtime -180** = last modified time,  
+**-atime -180** =  
 
+**File Permissions and Attributes**
+
+Attributes
+
+When using a ls -l the first character displayed is the file type
+
+- = file 
+d = directory
+l = symbolic link 
+b = block device (storage)
+c = character device (terminal)
+
+**Permissions**
+
+Permissions use the next 9 characters to display the permissions for the file’s owner, the file’s group owner, and the rest of the users (commonly referred to as “the world”). Below are the numbers used when calculating the permissions 
+
+R=4
+W=2
+X=1
+
+For example if we want to Grant read, write, and execute permissions for a file to the owner and group owner, and read permissions for the world then we would calculate it by the following
+
+Owner = 4+2+1 = 7
+Group Owner = 4+2+1 = 7
+World = 4
+
+
+
+
+
+Practise test questions
+
+Add permisisons to a file
+Add permissions to a folder so they propagate down
