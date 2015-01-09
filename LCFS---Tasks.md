@@ -79,10 +79,22 @@ To revoke permissions e.g Grant read, write, and execute permissions for a file 
 
 sudo chmod 750 /tmp/file1
 
+**Partitioning **
 
+fdisk = configuring MBR partitions   
+fdisk /dev/sdb (or any block device) = command to start fdisk, this will bring up a command. 
 
+M = shows help
+p = shows current partition table
+l = list partition types that can be managed/configured by fdisk
+d = delete partition then w to write the changes
+n= used to create a new partition, p = default settings and will use all space on the partition.  
 
-Practise test questions
+gdisk = configuring  GPT partishions  
+
+gdisk /dev/sbd (or any block device)
+
+**Practise test questions**
 
 Add permisisons to a file
 Add permissions to a folder so they propagate down
