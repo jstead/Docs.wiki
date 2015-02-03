@@ -6,13 +6,18 @@ deb http://downloads.linux.hp.com/SDR/downloads/MCP/ubuntu 12.04-LTS/current non
 
 then apt-get update & apt-get install hponcfg & apt-get hp-health, if there are any dependencies add
 
-deb http://uk.archive.ubuntu.com/ubuntu/ precise main restricted
+deb http://uk.archive.ubuntu.com/ubuntu/ precise main restricted  
 deb-src http://uk.archive.ubuntu.com/ubuntu/ precise main restricted
 
-deb http://archive.ubuntu.com/ubuntu precise main restricted
+deb http://archive.ubuntu.com/ubuntu precise main restricted  
 deb http://archive.ubuntu.com/ubuntu precise-updates main restricted
 
 hponcfg -w /tmp/iLO_ouput.out  - this saves a copy of the ILO config to the file output.out
+
+
+
+
+http://repogen.simplylinux.ch/# - Source list generator
  
 
 
