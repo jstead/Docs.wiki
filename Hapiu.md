@@ -15,3 +15,14 @@ if access is denied use the curl command from /z**-auth/services/10_get_*hapiu-k
 if not work specify --ntlm --*username*.prov (uses ntlm not kerbros, time/dns issue??)
 
 
+Below is a GPO issue
+
+18/02/2015 23:09 : windows-zynstra-upgrade : ERROR : Process failed with exit code:1.C:\Windows\TEMP\WZU\zynstra-win-patching-framework_0.0-5_win\DEBIAN\postinst.ps1 : Exception setting 
+"NotificationLevel": "Exception from HRESULT: 0x80240037"
+At line:1 char:1
++ C:\Windows\TEMP\WZU\zynstra-win-patching-framework_0.0-5_win\DEBIAN\postinst.ps1 ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [postinst.ps1], SetValueInvocationException
+    + FullyQualifiedErrorId : CatchFromBaseAdapterSetValueTI,postinst.ps1
+
+
