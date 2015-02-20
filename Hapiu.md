@@ -42,3 +42,9 @@ Files to check config
 
 /etc/apache2/conf.d/add_rails_to_apache
 
+
+
+
+/admin = zynstra-adm + any in the Zyn HAP Business Ownrs
+/operators = Cloud credentials
+
