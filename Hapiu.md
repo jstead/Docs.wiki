@@ -26,3 +26,11 @@ At line:1 char:1
     + FullyQualifiedErrorId : CatchFromBaseAdapterSetValueTI,postinst.ps1
 
 
+Provisionhapui with no trust in place
+
+change the below to be the domain names of the local domain
+
+/etc/zyn-auth/management-domain.properties
+/etc/zyn-auth/provision.properties
+
+then run /usr/local/z**-auth ./provision-auth*.sh username.prov *password*
