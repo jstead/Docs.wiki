@@ -14,6 +14,9 @@ if access is denied use the curl command from /z**-auth/services/10_get_*hapiu-k
 
 if not work specify --ntlm --*username*.prov (uses ntlm not kerbros, time/dns issue??)
 
+check if ZDC is working
+
+curl --negotiate -u : http://zdc:483/DCToolService/UService.svc/users
 
 Below is a GPO issue
 
@@ -33,4 +36,9 @@ change the below to be the domain names of the local domain
 /etc/zyn-auth/management-domain.properties
 /etc/zyn-auth/provision.properties
 
-then run /usr/local/z**-auth ./provision-auth*.sh username.prov *password*
+then run /usr/local/z**-auth ./provision-auth*.sh username.prov/zynstra-adm *password*
+
+Files to check config
+
+/etc/apache2/conf.d/add_rails_to_apache
+
