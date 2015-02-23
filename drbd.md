@@ -2,7 +2,7 @@
 
 grep "server1" *
 
-Decrease/increase disk size single node
+Delete/Create new disk size single node
 
 find disk to be reduced lvs |grep *servername*
 
