@@ -1,6 +1,6 @@
 PBIS (Power Broker Identity Services)
 
-pbis DB issue on NETDD - stop eventlog & reapsysl (/opt/pbis/bin/lwsm list && lwsm stop) and delete DB
+pbis DB issue on NET - stop eventlog & reapsysl (/opt/pbis/bin/lwsm list && lwsm stop) and delete DB
 
 /opt/pbis/bin/lwsm - pbis own service manager
 
