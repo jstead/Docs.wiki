@@ -18,6 +18,8 @@ hponcfg -w /tmp/iLO_ouput.out  - this saves a copy of the ILO config to the file
 
 
 http://repogen.simplylinux.ch/# - Source/repo list generator
+
+https://rodolfovaraujo.wordpress.com/2012/05/25/reconfigure-ilo-network-settings-using-hponcfg/ - make changes to ILO
  
 
 
