@@ -20,3 +20,12 @@ wbinfo - uses winbind to query a domain
 wbinfo -u
 wbinfo -g
 
+
+new fmgr
+
+/etc/cron.d/kshares - this runs shares script
+
+/etc/samba/kshares.conf
+
+
+
