@@ -12,6 +12,9 @@ if access is denied use the curl command from /z**-auth/services/10_get_*hapiu-k
 
  curl --data  "ServiceType=http&hostname=${myhost}" --negotiate --user : "http://zdc/WebService1/Service1.asmx/GetKeytab"
 
+sudo curl --data  "ServiceType=http&hostname=zhapui-01" --ntlm --user "user:pass" "http://zdc/WebService1/Service1.asmx/GetKeytab" -o /etc/apache-*hapui.keytab
+
+
 if not work specify --ntlm --*username*.prov (uses ntlm not kerbros, time/dns issue??)
 
 check if ZDC is working
