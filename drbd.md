@@ -27,5 +27,15 @@ do drbdoverview and check disk is there
 Change the resources to primary ****_primary.sh z*** & check drbd overview 
 
 
+If drbd-overview shows Unconfigured . . . . for all resources
+
+/zyn/config then mv done_diskdd_init done_diskdd_init.bak
+
+start drbd
+
+change init.bak to init
+
+start the zyn-synch-vm-status service
+
 
 
