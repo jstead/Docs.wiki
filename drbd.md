@@ -39,3 +39,19 @@ start the zyn-synch-vm-status service
 
 
 
+WFconnection 
+
+follow instructions on github, if not syncing because of WFconnection on a cluster after potential split brain
+
+on bad side disconnect the resource and then attempt to connect on the good side
+
+if above doesn't work, then disconnect resource and use drbdadm connect --discard-my-data on bad side then connect on good side
+
+if above doesn't work may need to down the resource then use create-md to recreate the meta data
+
+
+
+
+
+
+
